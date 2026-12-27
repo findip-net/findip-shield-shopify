@@ -268,7 +268,7 @@ export default function Index() {
 
       <s-section heading="Connect Shield">
         <s-paragraph>
-          FindIP Shield detects VPN, proxy, Tor, hosting, and malicious traffic from consented
+          FindIP Shield detects VPN, proxy, Tor, and malicious traffic from consented
           storefront events. No theme changes are required.
         </s-paragraph>
         <connectionFetcher.Form method="post">

@@ -1,6 +1,6 @@
 # FindIP Shield for Shopify
 
-FindIP Shield adds consent-aware visitor network risk detection to Shopify storefronts. It uses Shopify's Web Pixels API to send privacy-minimized event metadata to FindIP Shield, where the visitor IP observed by FindIP's servers is evaluated for VPN, proxy, Tor, hosting, datacenter, and malicious-network signals.
+FindIP Shield adds consent-aware visitor network risk detection to Shopify storefronts. It uses Shopify's Web Pixels API to send privacy-minimized event metadata to FindIP Shield, where the visitor IP observed by FindIP's servers is evaluated for VPN, proxy, Tor, and malicious-network signals.
 
 ## See Shield in action
 

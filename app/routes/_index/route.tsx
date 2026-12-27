@@ -19,7 +19,7 @@ export default function App() {
       <div className={styles.content}>
         <h1 className={styles.heading}>FindIP Shield for Shopify</h1>
         <p className={styles.text}>
-          Detect VPNs, proxies, Tor, datacenter traffic, and other high-risk
+          Detect VPNs, proxies, Tor, known malicious sources, and other high-risk
           storefront visits with privacy-conscious network and event metadata.
         </p>
         <ul className={styles.list}>
